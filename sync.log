@@ -1,8 +1,18 @@
 pinned=792440e8a560a4a3f63748cdee70491ecd412982
-latest=ca782ed8b3c2c521cead8e1720d55c3a5dbf2347
+latest=a19705b938adff9da71d626b13e8c7901370f8ef
 Updated 1 managed files:
-- skills/reframe/SKILL.md
+- skills/no-prose/SKILL.md
 
-Upstream moved 1 files the port owns and the updater never writes:
+Upstream moved 96 files the port owns and the updater never writes:
 - skills/poteto-help/SKILL.md
+- skills/poteto-help/references/recipes.md
+- skills/poteto-mode/playbooks/eval.md
+- skills/statechart/SKILL.md
+- skills/statechart/references/render.md
+- skills/statechart/scripts/lean/Extract.lean (added upstream after 792440e8; the port does not have it)
+- skills/statechart/scripts/lean/backends/lemma-chart.ts (added upstream after 792440e8; the port does not have it)
+- skills/statechart/scripts/lean/backends/mermaid.ts (added upstream after 792440e8; the port does not have it)
+- skills/statechart/scripts/lean/backends/proof-chart.ts (added upstream after 792440e8; the port does not have it)
+- skills/statechart/scripts/lean/backends/report.ts (added upstream after 792440e8; the port does not have it)
+- ... and 86 more, listed in full by --check
 Merge these by hand, then advance the pin. Until then the pin stays at the older revision.
